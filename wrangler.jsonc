@@ -1,0 +1,1 @@
+{"$schema":"node_modules/wrangler/config-schema.json","compatibility_date":"2025-09-27","main":"src/index.js","name":"infra2api","observability":{"enabled":true},"vars":{"DEEPINFRA_BASE_URL":"https://api.deepinfra.com/v1/openai"}}
